@@ -1,0 +1,6 @@
+apiVersion: v2
+name: news-explorer
+description: A Helm chart for News Explorer (React + Node.js Proxy)
+type: application
+version: 0.1.0
+appVersion: "1.0.0"

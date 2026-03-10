@@ -1,0 +1,29 @@
+# Default values for news-explorer.
+
+replicaCount: 1
+
+image:
+  # Replace with your actual pushed images
+  frontend:
+    repository: rmane0069/news-explorer-frontend
+    tag: "latest"
+    pullPolicy: Always
+  backend:
+    repository: rmane0069/news-explorer-backend
+    tag: "latest"
+    pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 80
+
+# The name of the existing Kubernetes secret that contains GNEWS_API_KEY
+secretName: gnews-secret
+
+resources:
+  limits:
+    cpu: 200m
+    memory: 256Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
